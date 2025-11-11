@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Speed Typing Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1>Speed Typing Game</h1>
+
+    <div class="controls">
+      <label>
+        Duration:
+        <select id="duration">
+          <option value="15">15s</option>
+          <option value="30" selected>30s</option>
+          <option value="60">60s</option>
+          <option value="120">120s</option>
+        </select>
+      </label>
+      <button id="startBtn" class="btn">Start</button>
+      <button id="restartBtn" class="btn ghost">Restart</button>
+
+      <div class="meta">
+        <div class="timer">Time: <span id="time">30</span>s</div>
+      </div>
+    </div>
+
+    <div id="prompt" class="prompt" aria-live="polite"></div>
+
+    <textarea id="input" placeholder="Type here..." disabled></textarea>
+
+    <div class="stats">
+      <div class="stat">
+        <div id="wpm" class="num">0</div>
+        <small>WPM</small>
+      </div>
+      <div class="stat">
+        <div id="accuracy" class="num">100%</div>
+        <small>Accuracy</small>
+      </div>
+      <div class="stat">
+        <div id="cpm" class="num">0</div>
+        <small>CPM (chars/min)</small>
+      </div>
+      <div class="stat">
+        <div id="typed" class="num">0</div>
+        <small>Typed</small>
+      </div>
+    </div>
+
+    <footer>
+      <div class="seed">Random prompt set · lightweight</div>
+      <div>Tip: Press <strong>Start</strong> then focus the box and begin typing.</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
